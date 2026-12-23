@@ -2,8 +2,6 @@
 
 An app to explore the Palmer Penguins dataset with interactive charts. Try it here: [palmerpenguins.streamlit.app](https://palmerpenguins.streamlit.app/).
 
-Updated: December 2026
-
 ## Pages
 
 - **About:** background of the app
