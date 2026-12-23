@@ -25,7 +25,7 @@ def main():
         },
         inplace=True,
     )
-    st.subheader("Peak into the dataset:")
+    st.subheader("Peek into the dataset:")
     st.write(df.head())
 
 
@@ -45,8 +45,8 @@ def main():
         This interactive scatter plot shows all data points for bill length and bill depth for each penguin species. By visualizing each data point, we can observe how these measurements differ and overlap between species.
         
         **Key Insights:**
-        - **Adelie Penguins** tend to have shorter bill lengths and smaller bill depths compared to other species.
-        - **Gentoo Penguins** generally exhibit longer bill lengths.
+        - **Adelie Penguins** tend to have the shortest bills, but their bills are as deep as those of Chinstrap penguins.
+        - **Gentoo Penguins** have long bills with the smallest depth of all three species.
         - **Chinstrap Penguins** often show similar bill depths to Adelie but have longer bills.
         
         The plot helps us to visually distinguish species based on their bill characteristics, which is important for identification and understanding species differences.
@@ -92,7 +92,7 @@ def main():
     
     **Key Insights:**
     - **Gentoo Penguins** generally have longer flippers compared to Adelie and Chinstrap penguins, indicating a possible adaptation for efficient swimming.
-    - **Adelie Penguins** show a wider range of flipper lengths compared to Chinstrap penguins, suggesting more variation within the species.
+    - **Adelie Penguins** have the shortest flippers on average. Their distribution overlaps strongly with that of Chinstrap penguins.
     
     The plot highlights the physical adaptations of different penguin species that may relate to their habitat and lifestyle.
     """
