@@ -1,5 +1,7 @@
-import streamlit as st
 import os
+
+import streamlit as st
+
 
 def main():
     st.header("About the Penguin App", divider="blue")
@@ -7,12 +9,12 @@ def main():
     st.image(
         image_path,
         caption="Illustration of the three species of penguins featured in the Palmer Penguins dataset. Source: Allison Horst.",
-        use_container_width=True,
+        width="stretch",
     )
 
     st.subheader("Penguins? What is it all about?")
     st.markdown(
-    """
+        """
     **Palmer Penguins:**
     
     These three adorable penguins—Chinstrap, Gentoo and Adelie—are the stars of the Palmer Penguins dataset, a popular resource for data analysis and visualization. 
@@ -29,6 +31,6 @@ def main():
     """
     )
 
+
 if __name__ == "__main__":
     main()
-

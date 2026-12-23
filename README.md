@@ -1,41 +1,27 @@
 # Palmer Penguins Streamlit App
 
-## Overview
+An app to explore the Palmer Penguins dataset with interactive charts. Try it here: [palmerpenguins.streamlit.app](https://palmerpenguins.streamlit.app/).
 
-This Streamlit app is designed for data exploration and visualization of the Palmer Penguins dataset. The app demonstrates how Streamlit can be used to create interactive and visually appealing data science applications.
-You can [find my penguin app here](https://palmerpenguins.streamlit.app/).
+Updated: December 2026
 
-## Features
+## Pages
 
-- **About this App**: Provides an overview of the app, its purpose, and background information.
-- **Penguins**: Detailed information about the Palmer Penguins dataset, including its significance and structure.
-- **Data Visualization**: Allows users to upload the Palmer Penguins dataset and create interactive scatter plots using Altair.
+- **About:** background of the app
+- **Dataset:** the data and the most important differences between the three species
+- **Visual Interaction:** upload the data as a CSV file and choose the axes of the chart yourself
 
-## How to Install
+## Start
 
-To run the app locally, follow these steps:
+```bash
+git clone https://github.com/Aneifer/vis_palmer_penguins.git
+cd vis_palmer_penguins
+pip install -r requirements.txt
+streamlit run About.py
+```
 
+## Data
 
-**Clone the Repository**: 
+Measurements of three penguin species on three islands of the Palmer Archipelago in Antarctica, such as bill length, flipper length and body mass.
 
-   ```bash
-   git clone https://github.com/yourusername/palmer-penguins-streamlit.git
-   ```
-   
-**Install Requirements:**
-
-   ```
-   pip install -r requirements.txt
-   ```
-
-## Dataset
-
-The Palmer Penguins dataset contains data on three penguin species observed on three islands in the Palmer Archipelago, Antarctica. It includes measurements such as bill length, bill depth, flipper length, body mass, and more.
-
-For more information about the dataset, visit the [Palmer Penguins dataset GitHub page](https://github.com/allisonhorst/palmerpenguins).
-
-## Links
-
-- [Palmer Penguins dataset](https://github.com/allisonhorst/palmerpenguins)
-- [CSV File for Upload](https://github.com/tylerjrichards/Streamlit-for-Data-Science/blob/main/penguin_app/penguins.csv)
-
+- [Dataset and documentation](https://github.com/allisonhorst/palmerpenguins)
+- [CSV file for the upload](https://github.com/tylerjrichards/Streamlit-for-Data-Science/blob/main/penguin_app/penguins.csv)
