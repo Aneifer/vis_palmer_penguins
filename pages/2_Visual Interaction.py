@@ -1,18 +1,14 @@
-import streamlit as st
-import pandas as pd
 import altair as alt
+import pandas as pd
+import streamlit as st
 
-# Define custom colors for each species based on the image
-species_colors = {
-    "Adelie": "#3B3B6D",    # Dark blue
-    "Chinstrap": "#4B788C", # Medium blue
-    "Gentoo": "#61A9A6"     # Light teal
-}
+species_colors = {"Adelie": "#3B3B6D", "Chinstrap": "#4B788C", "Gentoo": "#61A9A6"}
+
 
 def main():
     st.header("Visual Interaction", divider="blue")
     st.write(
-    """
+        """
     This is the interactive visualization section! Here, you can upload your own Penguin CSV file 
     and customize the scatter plots to explore the data in various ways. 
     Feel free to choose different variables and visualize the relationships between them.
@@ -47,7 +43,12 @@ def main():
                 st.write(df)
 
                 st.subheader("Interactive Scatter Plot with Altair")
-                numeric_columns = ["bill length (mm)", "bill depth (mm)", "flipper length (mm)", "body mass (g)"]
+                numeric_columns = [
+                    "bill length (mm)",
+                    "bill depth (mm)",
+                    "flipper length (mm)",
+                    "body mass (g)",
+                ]
                 x_axis = st.selectbox(
                     "Choose X axis",
                     options=numeric_columns,
@@ -64,8 +65,9 @@ def main():
                     index=0,
                 )
 
-                # Define a color scale for species based on the custom colors
-                color_scale = alt.Scale(domain=list(species_colors.keys()), range=list(species_colors.values()))
+                color_scale = alt.Scale(
+                    domain=list(species_colors.keys()), range=list(species_colors.values())
+                )
 
                 scatter_chart = (
                     alt.Chart(df)
@@ -73,8 +75,10 @@ def main():
                     .encode(
                         x=x_axis,
                         y=y_axis,
-                        color=alt.Color(color_var, scale=color_scale) if color_var == "species" else color_var,
-                        tooltip=list(df.columns)
+                        color=alt.Color(color_var, scale=color_scale)
+                        if color_var == "species"
+                        else color_var,
+                        tooltip=list(df.columns),
                     )
                     .interactive()
                 )
@@ -85,7 +89,10 @@ def main():
                     "Sorry, but this seems to be the wrong CSV file. Please check if you uploaded the Palmer Penguins data."
                 )
         except Exception as e:
-            st.error(f"An error occurred while processing the file: {e}. Please ensure you upload a valid CSV file.")
+            st.error(
+                f"An error occurred while processing the file: {e}. Please ensure you upload a valid CSV file."
+            )
+
 
 if __name__ == "__main__":
     main()
