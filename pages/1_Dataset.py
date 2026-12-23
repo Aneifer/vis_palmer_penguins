@@ -70,8 +70,8 @@ def main():
     fig.update_traces(marker=dict(size=12,line=dict(width=1, color='white')))
 
     fig.update_layout(
-        xaxis_title="Bill Depth (mm)",
-        yaxis_title="Bill Length (mm)",
+        xaxis_title="Bill Length (mm)",
+        yaxis_title="Bill Depth (mm)",
         template="simple_white"
     )
 
