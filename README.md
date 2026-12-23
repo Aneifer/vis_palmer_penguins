@@ -9,7 +9,7 @@ You can [find my penguin app here](https://palmerpenguins.streamlit.app/).
 
 - **About this App**: Provides an overview of the app, its purpose, and background information.
 - **Penguins**: Detailed information about the Palmer Penguins dataset, including its significance and structure.
-- **Data Visualization**: Allows users to upload the Palmer Penguins dataset and create interactive scatter plots using Altair.
+- **Data Visualization**: Allows users to upload the Palmer Penguins dataset as a CSV file and create interactive scatter plots using Altair.
 
 ## How to Install
 
@@ -19,13 +19,20 @@ To run the app locally, follow these steps:
 **Clone the Repository**: 
 
    ```bash
-   git clone https://github.com/yourusername/palmer-penguins-streamlit.git
+   git clone https://github.com/Aneifer/vis_palmer_penguins.git
+   cd vis_palmer_penguins
    ```
    
 **Install Requirements:**
 
    ```
    pip install -r requirements.txt
+   ```
+
+**Start the App:**
+
+   ```bash
+   streamlit run About.py
    ```
 
 ## Dataset
