@@ -20,7 +20,7 @@ def main():
     """
     )
 
-    uploaded_file = st.file_uploader("", type="csv")
+    uploaded_file = st.file_uploader("Upload your Penguin CSV file", type="csv")
     if uploaded_file is not None:
         try:
             df = pd.read_csv(uploaded_file)
@@ -79,7 +79,7 @@ def main():
                     .interactive()
                 )
 
-                st.altair_chart(scatter_chart, use_container_width=True)
+                st.altair_chart(scatter_chart, width="stretch")
             else:
                 st.error(
                     "Sorry, but this seems to be the wrong CSV file. Please check if you uploaded the Palmer Penguins data."

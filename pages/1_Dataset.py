@@ -82,7 +82,7 @@ def main():
     # include illustration of a bill of a penguin
     st.subheader("Bill of a penguin")
     image_path = os.path.join("media", "24_Palmer Penguins_Bill length and depth_Anna Neifer.png")
-    st.image(image_path, caption="Illustration explains bill length and depth of penguins. Source: Allison Horst.", use_container_width=True)
+    st.image(image_path, caption="Illustration explains bill length and depth of penguins. Source: Allison Horst.", width="stretch")
 
     # Create a violin plot
     st.subheader("Flipper Length by Species")
@@ -100,9 +100,9 @@ def main():
 
 
     sns.color_palette("mako")
-    plt.figure(figsize=(10, 6))
-    sns.violinplot(x="species", y="flipper length (mm)", data=df, palette=species_colors)
-    st.pyplot(plt)
+    fig, ax = plt.subplots(figsize=(10, 6))
+    sns.violinplot(x="species", y="flipper length (mm)", hue="species", data=df, palette=species_colors, legend=False, ax=ax)
+    st.pyplot(fig)
 
     st.subheader("Correlation between Body Mass and Flipper Length")
     
